@@ -1,0 +1,5 @@
+streamlit
+openai
+fpdf
+qdrant-client
+PyPDF2
